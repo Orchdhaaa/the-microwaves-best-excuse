@@ -1,0 +1,1 @@
+{"description":"The funniest one-line excuse a microwave gives when it stops heating food but keeps spinning.","license":"MIT","main":"main.ts","name":"the-microwaves-best-excuse","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
